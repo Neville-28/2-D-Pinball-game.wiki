@@ -1,5 +1,7 @@
 Welcome to the 2-D-Pinball-game wiki!
 
+Modified by Jingyu Liu & Yezhou Ni
+
 This is the final report about our project.
 In this project we build a game based on our interests. This is a game that one player control the direction to avoid hit by the falling block.
 
