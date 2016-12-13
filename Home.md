@@ -8,3 +8,10 @@ At first we know how to show colors and squares in the screen. However we don't 
 So we search online to learn how to design a VGA on the Quartus two. 
 
 2 Instruction
+In this VGA game. We first try to show the background through VGA to the screen. After we modified the model VGA we get our background work. Then we gonna build some squares and rectangles. We build a basic rectangle and let it  move by using the button KEY1 AND KEY0. The KEY1 moves the square left and the KEY0 moves the square to right. Next we build squares and make them fall from the top of the screen. Then we want to build the logic between the rectangle and the squares.  This is a game that we want to let the rectangle avoiding touch the squares. The player should think himself as the rectangle and should not touch the squares falling from the "sky". The squares with different speed. So be aware of the squares from the both sides because with  the different speeds. You may avoid a square but touch another one. 
+
+3 Win-or-Lose
+Based on the time. We haven't add the score system to the game. But when you touch a square, the rectangle will return the middle. 
+When you survive for longer and longer the blocks will move faster and faster. The game will be more difficult. 
+
+4Citation:Modified based on the VGA made by the group: Parth Patel, Lan Baker, Yi Zhan.
