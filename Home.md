@@ -17,4 +17,5 @@ Based on the time. We haven't add the score system to the game. But when you tou
 When you survive for longer and longer the blocks will move faster and faster. The game will be more difficult. 
 
 4Citation:Modified based on the VGA searched online https://github.com/mstump/verilog-vga-controller
-                                                     http://fpga4fun.com/PongGame.html
+                                                    
+ http://fpga4fun.com/PongGame.html
