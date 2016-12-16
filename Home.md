@@ -16,4 +16,5 @@ In this VGA game. We first try to show the background through VGA to the screen.
 Based on the time. We haven't add the score system to the game. But when you touch a square, the rectangle will return the middle. 
 When you survive for longer and longer the blocks will move faster and faster. The game will be more difficult. 
 
-4Citation:Modified based on the VGA made by the group: Parth Patel, Lan Baker, Yi Zhan.
+4Citation:Modified based on the VGA searched online https://github.com/mstump/verilog-vga-controller
+                                                     http://fpga4fun.com/PongGame.html
